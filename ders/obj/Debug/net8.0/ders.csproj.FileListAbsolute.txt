@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\ders1\ders\ders\bin\Debug\net8.0\ders.exe
+C:\Users\User\Desktop\ders1\ders\ders\bin\Debug\net8.0\ders.deps.json
+C:\Users\User\Desktop\ders1\ders\ders\bin\Debug\net8.0\ders.runtimeconfig.json
+C:\Users\User\Desktop\ders1\ders\ders\bin\Debug\net8.0\ders.dll
+C:\Users\User\Desktop\ders1\ders\ders\bin\Debug\net8.0\ders.pdb
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.AssemblyInfo.cs
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.dll
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\refint\ders.dll
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.pdb
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ders.genruntimeconfig.cache
+C:\Users\User\Desktop\ders1\ders\ders\obj\Debug\net8.0\ref\ders.dll
